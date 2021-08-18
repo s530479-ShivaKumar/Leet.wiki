@@ -3,3 +3,4 @@
 3. Valid parentheses -> map of closing brackets to open brackets and take each index to validate. https://leetcode.com/problems/valid-parentheses/
 4. Course Schedule -> adjacencyList and inDegree maps -> add to queue and traverse.
 5. Word Search -> starting from [row][col] == s.chatAt(0) - > backtrack in all 4 directions.
+6. Linked List cycle -> fast and slow pointer meeting at a point -> found cycle.
