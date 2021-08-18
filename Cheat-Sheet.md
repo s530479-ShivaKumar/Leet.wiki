@@ -2,4 +2,4 @@
 2. Letter combination of a phone number --> backTRacking. https://leetcode.com/problems/letter-combinations-of-a-phone-number/solution/
 3. Valid parentheses -> map of closing brackets to open brackets and take each index to validate. https://leetcode.com/problems/valid-parentheses/
 4. Course Schedule -> adjacencyList and inDegree maps -> add to queue and traverse.
-5. 
+5. Word Search -> starting from [row][col] == s.chatAt(0) - > backtrack in all 4 directions.
