@@ -12,6 +12,18 @@ Thank you
 
 Hi (Name), Thank you for reaching out about this opportunity. I’m definitely interested in hearing more about the (Title) role with (Company). Would you be open to jumping on a call and answering a few questions? Have a great rest of the day and I look forward to hearing back from you. Thank you, (Your name)
  
+# After connecting to a Recruiter
+Hi Taylor,
+
+Thank you for accepting my connection request.
+
+As said, I am a Software Engineer with 4+ years of experience working at Cerner Corporation seeking new opportunities. I'd love to chat about whether my background might be a fit for any of your openings.
+
+Looking forward to hearing from you.
+
+Thanks
+
+Shiva
 
 
 
