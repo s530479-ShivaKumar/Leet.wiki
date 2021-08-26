@@ -26,6 +26,21 @@ Thanks
 Shiva
 
 
+Shiva Kumar sent the following message at 10:23 AM
+View Shiva ’s profileShiva Kumar
+Shiva Kumar  10:23 AM
+
+Hi Micah,
+Thank you for reaching out.
+It looks like great opportunity that aligns with my passion and I am interested in it.
+Please look at my attached resume.
+You can call me at 6605280528.
+I will be free Monday after noon.
+
+Thanks
+Shiva
+
+
 
 # Cerner
 As a Software Engineer
