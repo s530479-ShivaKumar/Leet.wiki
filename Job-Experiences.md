@@ -13,3 +13,6 @@
 1. Written test
 * hahsMap problem
 *   Trie - Word Break II(Similar Kind).
+2.Techinal Screening 9/4/2021
+* Half n  hr behavioral
+* number of islands problem and follow up questions making it to tides.
