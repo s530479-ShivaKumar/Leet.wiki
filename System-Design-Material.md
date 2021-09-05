@@ -58,3 +58,24 @@
 * Anonymous
 * Transparent
 ### Reverse Proxy
+
+## Databases
+### SQL
+* Relational databases store data in rows and columns.
+* MySQL, Oracle, MS SQL Server, SQLite, Postgres, and MariaDB.
+###  NO SQL
+1. Key-Value Stores
+* Redis, Voldemort, and Dynamo.
+1. Document Databases
+* CouchDB and MongoDB.
+1. Wide-Column Databases
+* Cassandra and HBase.
+1. Graph Databases
+* Neo4J and InfiniteGraph.
+### Differences between SQL and NoSQL
+1. Storage
+1. Schema
+1. Querying
+1. Scalability
+1. Reliability or ACID compliance
+
