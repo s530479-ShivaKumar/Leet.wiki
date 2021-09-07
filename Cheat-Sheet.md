@@ -5,3 +5,6 @@
 5. Word Search -> starting from [row][col] == s.chatAt(0) - > backtrack in all 4 directions.
 6. Linked List cycle -> fast and slow pointer meeting at a point -> found cycle.
 7. https://leetcode.com/problems/sort-array-by-increasing-frequency/
+8.https://leetcode.com/problems/delete-node-in-a-linked-list/
+9.https://leetcode.com/problems/remove-linked-list-elements/
+10. https://leetcode.com/problems/remove-element/
