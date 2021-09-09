@@ -80,4 +80,23 @@
 1. Reliability or ACID compliance
 
 # System Design Problems
+## tiny URL
+1. Functional Requirements
+* Should create a short url of fixed size when given a big URL
+* Should retrieve the big URL when short url is given
+* User login
+* 
+2. Non functinal requirements
+* System should be available
+* System should be Scalable
+* System should be durable
+* System should be consistent.
+3. API design
+* CreateURL(userToken, longURL, expirationTime)
+* get(userToken, shortURL)
+* deleteURL(userToken, shortURL)
+4. DBSchema
+NoSql will be good as we don't have much mappings and it can scale easily.
+5. Architectural design
+
 
