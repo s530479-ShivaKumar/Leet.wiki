@@ -10,7 +10,10 @@
 * Team lead emergency leave- I took up the initiative to take up the tasks and with the help of other engineers I was able to finish that as well
 6. Mistakes you made?
 * It was during my intitial days in the team, when asked to estimate the time for a project, I underestimated the time to complete the task, and I realized that when I started working on it, I realized that early and talked to my manager about that. And luckly I managed to complete the task taking some help from my manager and team. As a result of that experience, from then Before I tried to estimate the work, I did my background work efore the estimation and learned estimating the tasks better from then.
-7. 
+7. Customer help - Compare two xrays - Changelayout - Preference dashboard - checked back again.
+8. Failed at work - Estimation of the work
+9. Difficult challange at work - 3D reconstruction tool
+10. 
 
 
 
