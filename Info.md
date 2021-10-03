@@ -67,3 +67,11 @@ As a Software Engineer
 Java, Python, C#, React.js, Node.js, JavaScript, Bootstrap, HTML5, CSS3, JSON,  Spring MVC, Spring Boot, Spring Security, Hibernate ORM, Spring Data JPA, Web Services, Junit, Mockito, MYSQL, SQL Server, Oracle, H2, and MongoDB Databases,
 
 Eclipse, VS Code, PyCharm, Maven, Jenkins, Jira, Crucible, Git, SVN, Healthcare IT and Dicom Medical Imaging Standards, Agile Methodologies, Windows, Unix OS, AWS EC2 and S3.
+
+
+#DoorDash
+* Taking new challenges and have an impact
+* Working along best people to learn and share knowledge
+* Good career growth
+* Great culture at doordash
+* Implementing software with industry best standards.
